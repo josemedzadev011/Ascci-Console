@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blk"
+version = "0.1.0"
+description = "BLK — el sistema solar de Blackstone Medical Services en la terminal."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["rich>=13.7"]
+
+[project.scripts]
+blk = "blk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
